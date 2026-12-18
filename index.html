@@ -374,6 +374,10 @@ Information Seeking and Learning</a>, completed during my internship with Micros
               <a class="button" href="{{ paper.paper_pdf | prepend: site.baseurl }}" target="_blank">Paper</a>
             {% endif %}
 
+            {% if paper.blog %}
+              <a class="button" href="{{ paper.blog }}" target="_blank">Blog</a>
+            {% endif %}
+             
             {% if paper.slides %}
               <a class="button" href="{{ paper.slides | prepend: site.baseurl }}" target="_blank">Slides</a>
             {% endif %}
