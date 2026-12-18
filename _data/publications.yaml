@@ -152,6 +152,7 @@ papers:
     authors: "<b>Shravika Mittal</b>, Su Lin Blodgett, Q. Vera Liao"
     venue: "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society (AIES). 2026."
     paper_pdf: "https://ojs.aaai.org/index.php/AIES/article/view/43271"
+    note: Featured in Georgia Tech's School of Interactive Computing <a href="https://www.cc.gatech.edu/news/google-it-study-shows-search-engines-support-independent-learning-better-chatbots">newsletter</a>.
     selected: y
 
   - title: "Follow the Rules (or Not): Community Norms and AI-Generated Support in Online Health Communities"
